@@ -44,11 +44,11 @@ Cada módulo simula um sistema real utilizando dados de APIs públicas.
 ---
 
 ## 📂 Estrutura
-src/
-├── components/
-│ ├── AtividadeTarefas.jsx
-│ ├── MonitorArtigos.jsx
-│ └── IndexadorEquipe.jsx
+- src/
+- ├── components/
+- │ ├── AtividadeTarefas.jsx
+- │ ├── MonitorArtigos.jsx
+- │ └── IndexadorEquipe.jsx
 
 
 ---
